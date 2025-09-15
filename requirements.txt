@@ -1,0 +1,4 @@
+textual
+sqlalchemy
+google-generativeai
+flake8
