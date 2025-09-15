@@ -1,0 +1,49 @@
+Screen {
+    layout: vertical;
+}
+
+Horizontal {
+    layout: horizontal;
+    height: 1fr;
+}
+
+#left-pane {
+    width: 25%;
+    padding: 1;
+    border: heavy white;
+}
+
+#middle-pane {
+    width: 35%;
+    padding: 1;
+    border: heavy white;
+    layout: vertical;
+}
+
+#right-pane {
+    width: 40%;
+    padding: 1;
+    border: heavy white;
+    layout: vertical;
+}
+
+#bot_list {
+    height: 1fr;
+    margin-bottom: 1;
+}
+
+#goal_input {
+    height: 15;
+    margin-bottom: 1;
+}
+
+#team_chat {
+    height: 1fr;
+    border: round white;
+    overflow-y: scroll;
+}
+
+#file_editor {
+    height: 1fr;
+    margin-bottom: 1;
+}

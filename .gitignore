@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database
+bots_collaborator.db
+
+# Logs
+*.log
+
+# Output
+collaboration_output.md
+
+# Environment
+.env
